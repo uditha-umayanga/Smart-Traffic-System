@@ -84,7 +84,7 @@
         document.getElementById('violationRows').innerHTML = violations.length
           ? violations.map(v => `
               <tr>
-                <td>${esc(new Date(v.ViolationDate).toLocaleString())}</td>
+                <td>${esc(new Date(v.ViolationDate).toLocaleString('en-US', { timeZone: 'UTC' }))}</td>
                 <td>${esc(VIOLATION_NAMES[v.ViolationType] || v.ViolationType)}</td>
                 <td>${esc(v.RecordedLocation)}</td>
                 <td>+${esc(v.DemeritPointsAdded)} pts</td>
