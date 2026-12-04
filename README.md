@@ -22,17 +22,9 @@
 
 ---
 
-## 📱 Mobile Interface & Live Demo Preview
+## 📊 Project Presentation
 
-| 1. Officer Authentication | 2. GPS Duty Checkpoint Setup | 3. Tactical Checkpoint Map |
-| :---: | :---: | :---: |
-| <img src="screenshots/login.jpeg" width="250" alt="Officer Login"> | <img src="screenshots/duty-setup.jpeg" width="250" alt="GPS Duty Setup"> | <img src="screenshots/dashboard-map.jpeg" width="250" alt="Dashboard Map"> |
-| *Badge ID login & admin onboarding gate* | *Auto-GPS detection & backup officer pairing* | *Live 500m perimeter & patrol surveillance* |
-
-| 4. Live AI ANPR Scanner | 5. Stolen Vehicle Alert | 6. Driver Demerit Audit |
-| :---: | :---: | :---: |
-| <img src="screenshots/anpr-scanner.jpeg" width="250" alt="Vehicle ANPR"> | <img src="screenshots/stolen-alert.jpeg" width="250" alt="Stolen Vehicle Alert"> | <img src="screenshots/driver-check.jpeg" width="250" alt="Driver Demerit Check"> |
-| *Camera/photo plate scan & registry lookup* | *Instant crimson alert & audio siren trigger* | *24-point limit audit & violation log* |
+<img width="427" height="240" alt="TRAFFIX CENTRAL" src="https://github.com/user-attachments/assets/d0a2c8df-e2d7-466d-b6eb-920e131ceeec" />
 
 ---
 
@@ -52,6 +44,19 @@
   * Uses **SQL Server ACID Transactions** (`BEGIN TRAN` / `COMMIT`) to record citations with mandatory witness officer verification and automatically flags drivers reaching **≥ 24 points** as `HIGH RISK`.
 * **🔐 Role-Based Security & Cross-Page Auto-Fill:**
   * Separates Head Administrator (`ID: 0000`) officer onboarding from Field Officer patrol workflows using `bcryptjs` password hashing, 8-hour `httpOnly` sessions, and seamless `sessionStorage` auto-fill across pages.
+
+---
+## 📱 Mobile Interface & Live Demo Preview
+
+| 1. Officer Authentication | 2. GPS Duty Checkpoint Setup | 3. Tactical Checkpoint Map |
+| :---: | :---: | :---: |
+| <img src="screenshots/login.jpeg" width="250" alt="Officer Login"> | <img src="screenshots/duty-setup.jpeg" width="250" alt="GPS Duty Setup"> | <img src="screenshots/dashboard-map.jpeg" width="250" alt="Dashboard Map"> |
+| *Badge ID login & admin onboarding gate* | *Auto-GPS detection & backup officer pairing* | *Live 500m perimeter & patrol surveillance* |
+
+| 4. Live AI ANPR Scanner | 5. Stolen Vehicle Alert | 6. Driver Demerit Audit |
+| :---: | :---: | :---: |
+| <img src="screenshots/anpr-scanner.jpeg" width="250" alt="Vehicle ANPR"> | <img src="screenshots/stolen-alert.jpeg" width="250" alt="Stolen Vehicle Alert"> | <img src="screenshots/driver-check.jpeg" width="250" alt="Driver Demerit Check"> |
+| *Camera/photo plate scan & registry lookup* | *Instant crimson alert & audio siren trigger* | *24-point limit audit & violation log* |
 
 ---
 
