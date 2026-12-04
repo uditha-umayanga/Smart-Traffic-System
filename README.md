@@ -24,8 +24,9 @@
 
 ## 📊 Project Presentation
 
-<img width="427" height="240" alt="TRAFFIX CENTRAL" src="https://github.com/user-attachments/assets/d0a2c8df-e2d7-466d-b6eb-920e131ceeec" />
-
+<p align = "center">
+<img width="100%" alt="TRAFFIX CENTRAL" src="https://github.com/user-attachments/assets/d0a2c8df-e2d7-466d-b6eb-920e131ceeec" />
+</p>
 ---
 
 ## ✨ Key Features
